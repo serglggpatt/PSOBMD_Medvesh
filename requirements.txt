@@ -5,3 +5,4 @@ numpy==2.3.5
 scipy==1.17.0
 requests==2.34.2
 matplotlib==3.10.8
+pydantic==2.13.4
