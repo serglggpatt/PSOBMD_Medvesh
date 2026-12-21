@@ -8,6 +8,7 @@ DEFAULT_FS = 250.0  # Гц
 CUTOFF_HZ = 35.0
 FILTER_ORDER = 6
 TREND_DEGREE = 2
+ROUNDING_FACTOR = 100
 # Длина дополнения по краям для sosfiltfilt и ФНЧ чётного порядка.
 PAD_LENGTH = 3 * (FILTER_ORDER + 1)
 
